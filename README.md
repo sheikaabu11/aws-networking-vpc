@@ -92,17 +92,3 @@ Attaching an Internet Gateway (IGW) to a VPC enables communication between the V
 ![Image](http://learn.nextwork.org/compassionate_red_daring_abiu/uploads/aws-networks-vpc_4ae90410)
 
 ---
-
-## Using the AWS CLI
-
-### What I'm doing in this extension
-
-### Exploring CloudShell and CLI
-
-### Debugging my setup
-
-### Comparing CloudShell vs AWS Console
-
----
-
----
